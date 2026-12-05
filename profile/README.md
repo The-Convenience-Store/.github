@@ -12,7 +12,7 @@ Every app on our shelf is open source. Run it yourself for free, or let us run i
 
 ## On the shelf
 
-**[Takeaway](https://github.com/The-Convenience-Store/takeaway)** records your meetings on your Mac. You get the full transcript, a clean copy without the ums and ahs, and a short summary. Search them, chat with them, or hand them to the AI you already use.
+**Takeaway** records your meetings on your Mac. You get the full transcript, a clean copy without the ums and ahs, and a short summary. Search them, chat with them, or hand them to the AI you already use.
 
 New apps will keep joining the shelf.
 
